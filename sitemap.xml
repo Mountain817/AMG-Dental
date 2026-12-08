@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://amgadvisory.net/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/en/</loc><lastmod>2026-12-07</lastmod><priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/en/services/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/tjenester/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/tjenester/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/tjenester/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/tjenester/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/tjenester/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/en/approach/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/tilnaerming/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/approach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/tilnaerming/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/tilnaerming/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/tilnaerming/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/approach/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/tilnaerming/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/en/markets/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/markeder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/markets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/markeder/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/markeder/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/markeder/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/markets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/markeder/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/en/team/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/team/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/team/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/team/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/team/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/en/contact/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/kontakt/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/kontakt/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/kontakt/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/en/privacy/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/personvern/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/personvern/"/>
+  </url>
+  <url><loc>https://amgadvisory.net/personvern/</loc><lastmod>2026-12-07</lastmod><priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="nb" href="https://amgadvisory.net/personvern/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://amgadvisory.net/en/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://amgadvisory.net/personvern/"/>
+  </url>
+</urlset>
