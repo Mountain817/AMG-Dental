@@ -300,6 +300,24 @@ h1,h2,h3{color:var(--ink);font-weight:500;letter-spacing:-.025em}
 .prose section:first-child{border-top:1px solid var(--ink)}
 .prose h2{font-size:22px;line-height:1.25;font-weight:500}
 .prose p{margin-top:12px;max-width:72ch}
+/* Dedicated service pages (25 Dec 2026) */
+.prose{max-width:860px}
+.prose section{padding-block:28px;border-top:1px solid var(--rule)}
+.prose section:first-child{border-top:1px solid var(--ink)}
+.prose h2,.prose h3{font-size:22px;line-height:1.25;font-weight:500}
+.prose p{margin-top:12px;max-width:72ch}
+.prose .dots{margin-top:16px}
+.deep-rows{max-width:none}
+.deep-rows .dots{border-top:0}
+.deep-rows .dots li:last-child{border-bottom:0;padding-bottom:0}
+@media (min-width:1001px){.deep-rows section{display:grid;grid-template-columns:.8fr 1.2fr;gap:0 clamp(40px,6vw,96px);padding-block:36px}.deep-rows section > div > :first-child{margin-top:0}.deep-rows .dots:first-child li:first-child{padding-top:0}.deep-rows .dots:first-child li:first-child::before{top:.7em}.deep-rows h2,.deep-rows h3{font-size:26px;font-weight:400}}
+.close-band{min-height:64vh}
+.split .deep-p{margin-top:22px;max-width:58ch}
+.deep-head{margin-bottom:clamp(32px,4vw,56px)}
+.deep-more{display:flex;flex-wrap:wrap;gap:14px 36px;margin-top:clamp(40px,5vw,64px)}
+.row-more{display:flex;flex-wrap:wrap;gap:10px 30px;margin-top:24px}
+@media (min-width:1001px){.foot-top{grid-template-columns:1.2fr 1.1fr .9fr 1.1fr}}
+
 /* Phones: links in lists are at least 32 px tall, easy to tap. */
 @media (max-width:720px){.site-footer ul{gap:2px}.site-footer a,.person .links a,.contact-grid dd a,.foot-bottom a,.consent-reopen{display:inline-block;padding-block:6px}}
 a[href^="tel:"]{white-space:nowrap}
@@ -360,12 +378,12 @@ a[href^="tel:"]{white-space:nowrap}
         <p class="lede">Rådgivning i alle faser av eierskapet, i et tempo som passer deg.</p>
       </div>
       <div class="cards">
-        <a class="card reveal" href="/tjenester/">
+        <a class="card reveal" href="/verdivurdering-av-bedrift/">
           <figure class="photo"><img decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1604151444627-924bd9074713?auto=format&amp;fit=crop&amp;w=800&amp;q=70" srcset="https://images.unsplash.com/photo-1604151444627-924bd9074713?auto=format&amp;fit=crop&amp;w=480&amp;q=70 480w, https://images.unsplash.com/photo-1604151444627-924bd9074713?auto=format&amp;fit=crop&amp;w=800&amp;q=70 800w, https://images.unsplash.com/photo-1604151444627-924bd9074713?auto=format&amp;fit=crop&amp;w=1200&amp;q=70 1200w" sizes="(max-width: 720px) 100vw, 50vw" alt="Marmorgangen på Operaen i Oslo"></figure>
           <h3>Strategiske valg og verdivurdering</h3>
           <p>Et tydelig og uavhengig bilde av selskapet, verdien og hva som kan styrke den, slik at du kan velge neste steg med trygghet.</p>
         </a>
-        <a class="card reveal" href="/tjenester/">
+        <a class="card reveal" href="/selge-bedrift/">
           <figure class="photo"><img decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1503423571797-2d2bb372094a?auto=format&amp;fit=crop&amp;w=800&amp;q=70" srcset="https://images.unsplash.com/photo-1503423571797-2d2bb372094a?auto=format&amp;fit=crop&amp;w=480&amp;q=70 480w, https://images.unsplash.com/photo-1503423571797-2d2bb372094a?auto=format&amp;fit=crop&amp;w=800&amp;q=70 800w, https://images.unsplash.com/photo-1503423571797-2d2bb372094a?auto=format&amp;fit=crop&amp;w=1200&amp;q=70 1200w" sizes="(max-width: 720px) 100vw, 50vw" alt="Enkelt møterom med et langt bord"></figure>
           <h3>Kjøp og salg av selskaper</h3>
           <p>Når du skal selge eller kjøpe: god forberedelse, den rette motparten i Norden og internasjonalt, og en diskret prosess helt i mål.</p>
@@ -375,7 +393,7 @@ a[href^="tel:"]{white-space:nowrap}
           <h3>Vekst og ny kapital</h3>
           <p>For selskaper som er klare til å vokse: en plan for veksten, finansieringsvalgene sammenlignet, og introduksjoner til investorer og partnere som passer.</p>
         </a>
-        <a class="card reveal" href="/tjenester/">
+        <a class="card reveal" href="/generasjonsskifte-i-bedrift/">
           <figure class="photo"><img decoding="async" loading="lazy" src="https://images.unsplash.com/photo-1663428520845-056989f8a664?auto=format&amp;fit=crop&amp;w=800&amp;q=70" srcset="https://images.unsplash.com/photo-1663428520845-056989f8a664?auto=format&amp;fit=crop&amp;w=480&amp;q=70 480w, https://images.unsplash.com/photo-1663428520845-056989f8a664?auto=format&amp;fit=crop&amp;w=800&amp;q=70 800w, https://images.unsplash.com/photo-1663428520845-056989f8a664?auto=format&amp;fit=crop&amp;w=1200&amp;q=70 1200w" sizes="(max-width: 720px) 100vw, 50vw" alt="Hus langs en norsk fjord"></figure>
           <h3>Generasjonsskifte og eierskifte</h3>
           <p>Muligheter for familie- og gründereide selskaper: en ny partner, overdragelse til ledelsen, eller et helt eller delvis salg.</p>
@@ -435,7 +453,7 @@ a[href^="tel:"]{white-space:nowrap}
           <li><a href="/kontakt/">Kontakt</a></li>
         </ul>
       </div>
-      <div>
+      <div><h2>Rådgivning</h2><ul><li><a href="/verdivurdering-av-bedrift/">Verdivurdering av bedrift</a></li><li><a href="/selge-bedrift/">Selge bedrift</a></li><li><a href="/kjope-bedrift/">Kjøpe bedrift</a></li><li><a href="/generasjonsskifte-i-bedrift/">Generasjonsskifte i bedrift</a></li><li><a href="/bedriftsradgivning-bergen/">Bedriftsrådgivning i Bergen</a></li></ul></div><div>
         <h2>Kontakt</h2>
         <ul>
           <li><a href="mailto:hello@amgadvisory.net">hello@amgadvisory.net</a></li>
